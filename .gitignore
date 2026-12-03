@@ -1,0 +1,23 @@
+data/
+*.vcf *.vcf.gz *.vcf.gz.tbi *.bcf *.bam *.bai *.cram *.crai
+*.fastq *.fastq.gz *.fq *.fq.gz
+*.csv *.tsv *.parquet *.sqlite *.db
+models/
+*.pkl *.joblib *.h5 *.keras *.onnx
+results/figures/*
+results/reports/*
+logs/*
+!results/figures/.gitkeep
+!results/reports/.gitkeep
+!logs/.gitkeep
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
